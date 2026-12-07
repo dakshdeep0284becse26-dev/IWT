@@ -1,0 +1,28 @@
+/* Element Selector */
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 20px;
+}
+
+/* Class Selector */
+.details{
+    color: #333;
+    font-size: 18px;
+    margin: 10px 0;
+}
+
+/* Element Selector */
+button{
+    background-color: blue;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 5px;
+}
+
+/* Hover Effect */
+button:hover{
+    background-color: darkblue;
+}
